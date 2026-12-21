@@ -5,10 +5,12 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/config.php';
 
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'lv_restaurant');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+// Valeurs par défaut XAMPP. En hébergement, définissez les variables d'environnement
+// DB_HOST, DB_NAME, DB_USER, DB_PASS (ou modifiez les valeurs ci-dessous).
+define('DB_HOST', getenv('DB_HOST') !== false && getenv('DB_HOST') !== '' ? getenv('DB_HOST') : 'localhost');
+define('DB_NAME', getenv('DB_NAME') !== false && getenv('DB_NAME') !== '' ? getenv('DB_NAME') : 'lv_restaurant');
+define('DB_USER', getenv('DB_USER') !== false && getenv('DB_USER') !== '' ? getenv('DB_USER') : 'root');
+define('DB_PASS', getenv('DB_PASS') !== false ? getenv('DB_PASS') : '');
 define('DB_CHARSET', 'utf8mb4');
 
 try {

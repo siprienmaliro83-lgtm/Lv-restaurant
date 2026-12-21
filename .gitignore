@@ -1,0 +1,17 @@
+# Logs / cache
+logs/*.log
+logs/*.txt
+
+# Fichiers uploadés (on garde uniquement la protection .htaccess)
+uploads/*
+!uploads/.htaccess
+
+# Config locale éventuelle (si vous en créez une)
+/config/database.local.php
+
+# OS / éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
